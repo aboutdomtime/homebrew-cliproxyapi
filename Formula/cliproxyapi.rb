@@ -1,17 +1,17 @@
 class Cliproxyapi < Formula
   desc "OpenAI/Gemini/Claude/Codex-compatible API router"
   homepage "https://github.com/router-for-me/CLIProxyAPI"
-  version "8.1.21"
+  version "8.1.23"
   license "MIT"
 
   depends_on :macos
 
   if Hardware::CPU.arm?
-    url "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.21/CLIProxyAPI_8.1.21_darwin_aarch64.tar.gz"
-    sha256 "3a5b7fe53f4d192794439d7b956ac2e73333d46a0ccd2f4482fb964ced8ca958"
+    url "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.23/CLIProxyAPI_8.1.23_darwin_aarch64.tar.gz"
+    sha256 "f519c572bfaa06244e9ce9c2146255e6b628bd5f034138d8c983b2eb4b610619"
   else
-    url "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.21/CLIProxyAPI_8.1.21_darwin_amd64.tar.gz"
-    sha256 "e042fe6bfb52967c5e050ce903f121cd3588772476035e0d8c0ff90f6c220e9b"
+    url "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.23/CLIProxyAPI_8.1.23_darwin_amd64.tar.gz"
+    sha256 "9dfebec66113bc611c247cf805aef5d5c62194475e16c016c83cf25cc2a17d2f"
   end
 
   livecheck do
@@ -63,6 +63,6 @@ class Cliproxyapi < Formula
 
   test do
     output = shell_output("#{bin}/cliproxyapi --help 2>&1")
-    assert_match "CLIProxyAPI Version: 8.1.21", output
+    assert_match "CLIProxyAPI Version: 8.1.23", output
   end
 end
